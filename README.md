@@ -1,9 +1,5 @@
-# CAT Reloaded Tasks
-
-| # | Task | Language | How to run |
-
-| 1 | Expense Tracker CLI | Python | python main.py |
-| 2 | Shortest String | JavaScript | node index.js |
-| 3 | Students SQL | SQL | run query.sql in any SQL engine |
-
-Short solutions to the selection tasks for CAT Reloaded's Backend circle.
+| # | Task | Stack | Folder | How to run |
+| --- | --- | --- | --- | --- |
+| 1 | Expense Tracker CLI | Python | 1-expense-tracker-cli | cd 1-expense-tracker-cli && python main.py |
+| 2 | Shortest string in a list | JavaScript | 2-shortest-string | cd 2-shortest-string && node index.js |
+| 3 | Students by grade range | SQL | 3-students-sql | open query.sql |
