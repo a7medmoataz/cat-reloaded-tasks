@@ -17,6 +17,9 @@ python main.py
 
 Then choose a number from the menu, and 0 to exit.
 
+## Screenshots
+In the same folder: Add & View.png, Calculate Total.png, Update & Delete.png
+
 ## How the code works
 - load and save: read and write the expenses in expenses.json.
 - read_amount and read_text: take input from the user and check it is valid.
